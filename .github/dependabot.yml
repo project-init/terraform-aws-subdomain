@@ -7,6 +7,7 @@ updates:
       interval: "monthly"
 
   # Terraform
+  
   - package-ecosystem: 'terraform'
     directory: '/'
     schedule:
